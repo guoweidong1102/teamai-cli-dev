@@ -1,11 +1,11 @@
 username: guoweidong1102
-updatedAt: 2026-11-15T04:00:13.251Z
+updatedAt: 2026-12-18T08:31:25.769Z
 skills:
   teamai:
     count: 362
     lastUsed: 2026-10-13T02:24:48.857Z
   my-knowledge-base:
-    count: 482
+    count: 493
     lastUsed: 2026-11-08T14:23:21.667Z
   i-have-adhd:
     count: 574
@@ -56,15 +56,15 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3155
+  sessions: 3217
   interrupt: 0
   toolReject: 0
-  correction: 319
-prompts: 13214
+  correction: 326
+prompts: 13446
 tokens:
-  input: 74430386
-  output: 3183216
-  cacheRead: 609063424
+  input: 74636880
+  output: 3194628
+  cacheRead: 611309519
   cacheCreation: 0
 daily:
   2026-10-12:
@@ -200,8 +200,8 @@ daily:
   2026-10-25:
     sessionsEnded: 26
     sessionsSucceeded: 26
-    promptTurns: 264
-    durationMs: 85340552
+    promptTurns: 273
+    durationMs: 88168331
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
@@ -218,202 +218,257 @@ daily:
     cacheReadTokens: 0
     cacheEligibleInputTokens: 122640
   2026-10-27:
-    sessionsEnded: 83
-    sessionsSucceeded: 83
-    promptTurns: 363
-    durationMs: 37610263
+    sessionsEnded: 86
+    sessionsSucceeded: 86
+    promptTurns: 376
+    durationMs: 38960195
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-10-28:
-    sessionsEnded: 46
-    sessionsSucceeded: 46
-    promptTurns: 46
-    durationMs: 15028591
+    sessionsEnded: 48
+    sessionsSucceeded: 48
+    promptTurns: 48
+    durationMs: 15682008
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-10-29:
-    sessionsEnded: 87
-    sessionsSucceeded: 87
-    promptTurns: 1070
-    durationMs: 118542402
+    sessionsEnded: 91
+    sessionsSucceeded: 91
+    promptTurns: 1123
+    durationMs: 124374604
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-10-30:
-    sessionsEnded: 90
-    sessionsSucceeded: 90
-    promptTurns: 228
-    durationMs: 10482048
+    sessionsEnded: 95
+    sessionsSucceeded: 95
+    promptTurns: 241
+    durationMs: 11101965
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-10-31:
-    sessionsEnded: 31
-    sessionsSucceeded: 31
-    promptTurns: 47
-    durationMs: 5443884
+    sessionsEnded: 33
+    sessionsSucceeded: 33
+    promptTurns: 50
+    durationMs: 5791613
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-01:
-    sessionsEnded: 30
-    sessionsSucceeded: 30
-    promptTurns: 30
-    durationMs: 923685
+    sessionsEnded: 32
+    sessionsSucceeded: 32
+    promptTurns: 32
+    durationMs: 985264
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-02:
-    sessionsEnded: 52
-    sessionsSucceeded: 52
-    promptTurns: 104
-    durationMs: 13508041
+    sessionsEnded: 56
+    sessionsSucceeded: 56
+    promptTurns: 112
+    durationMs: 14566599
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-03:
-    sessionsEnded: 46
-    sessionsSucceeded: 46
-    promptTurns: 136
-    durationMs: 7540384
+    sessionsEnded: 50
+    sessionsSucceeded: 50
+    promptTurns: 148
+    durationMs: 8223897
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-04:
-    sessionsEnded: 22
-    sessionsSucceeded: 11
-    promptTurns: 54
-    durationMs: 495240
-    sessionsCorrected: 11
+    sessionsEnded: 24
+    sessionsSucceeded: 12
+    promptTurns: 59
+    durationMs: 541553
+    sessionsCorrected: 12
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-05:
-    sessionsEnded: 32
-    sessionsSucceeded: 32
-    promptTurns: 142
-    durationMs: 80978315
+    sessionsEnded: 35
+    sessionsSucceeded: 35
+    promptTurns: 155
+    durationMs: 88344364
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-06:
-    sessionsEnded: 29
-    sessionsSucceeded: 29
-    promptTurns: 333
-    durationMs: 55033366
+    sessionsEnded: 32
+    sessionsSucceeded: 32
+    promptTurns: 371
+    durationMs: 61666694
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-07:
-    sessionsEnded: 16
-    sessionsSucceeded: 8
-    promptTurns: 24
-    durationMs: 1334840
-    sessionsCorrected: 8
+    sessionsEnded: 18
+    sessionsSucceeded: 9
+    promptTurns: 27
+    durationMs: 1501695
+    sessionsCorrected: 9
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-08:
-    sessionsEnded: 16
-    sessionsSucceeded: 16
-    promptTurns: 16
-    durationMs: 1874304
+    sessionsEnded: 18
+    sessionsSucceeded: 18
+    promptTurns: 18
+    durationMs: 2108592
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-09:
-    sessionsEnded: 19
-    sessionsSucceeded: 17
-    promptTurns: 99
-    durationMs: 20866958
-    sessionsCorrected: 2
+    sessionsEnded: 24
+    sessionsSucceeded: 21
+    promptTurns: 128
+    durationMs: 27151301
+    sessionsCorrected: 3
     pricedRequests: 0
     costMicros: 0
-    cacheReadTokens: 4263168
-    cacheEligibleInputTokens: 4627978
+    cacheReadTokens: 6394752
+    cacheEligibleInputTokens: 6941967
   2026-11-10:
-    sessionsEnded: 2
-    sessionsSucceeded: 1
-    promptTurns: 4
-    durationMs: 215990
-    sessionsCorrected: 1
+    sessionsEnded: 4
+    sessionsSucceeded: 2
+    promptTurns: 8
+    durationMs: 431980
+    sessionsCorrected: 2
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-11:
-    sessionsEnded: 4
-    sessionsSucceeded: 4
-    promptTurns: 7
-    durationMs: 130335
+    sessionsEnded: 8
+    sessionsSucceeded: 8
+    promptTurns: 14
+    durationMs: 260670
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-12:
-    sessionsEnded: 2
-    sessionsSucceeded: 2
-    promptTurns: 2
-    durationMs: 2285
+    sessionsEnded: 4
+    sessionsSucceeded: 4
+    promptTurns: 4
+    durationMs: 4570
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-13:
-    sessionsEnded: 2
-    sessionsSucceeded: 2
-    promptTurns: 2
-    durationMs: 2323
+    sessionsEnded: 4
+    sessionsSucceeded: 4
+    promptTurns: 4
+    durationMs: 4646
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-14:
-    sessionsEnded: 2
-    sessionsSucceeded: 1
-    promptTurns: 3
-    durationMs: 43781
-    sessionsCorrected: 1
+    sessionsEnded: 4
+    sessionsSucceeded: 2
+    promptTurns: 6
+    durationMs: 87562
+    sessionsCorrected: 2
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
   2026-11-15:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 1
-    durationMs: 10499
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 2
+    durationMs: 20998
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
+  2026-12-05:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 2
+    durationMs: 196715
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
+  2026-12-15:
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 3
+    durationMs: 91415
+    sessionsCorrected: 0
+    pricedRequests: 5
+    costMicros: 7913
+    cacheReadTokens: 114511
+    cacheEligibleInputTokens: 138600
+    priceVersion: litellm-2026-10-31-b264711
+attended:
+  interventions:
+    sessions: 4
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 6
+  tokens:
+    input: 24089
+    output: 671
+    cacheRead: 114511
+    cacheCreation: 0
+  daily:
+    2026-12-05:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 2
+      durationMs: 196715
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+    2026-12-15:
+      sessionsEnded: 2
+      sessionsSucceeded: 2
+      promptTurns: 3
+      durationMs: 91415
+      sessionsCorrected: 0
+      pricedRequests: 5
+      costMicros: 7913
+      cacheReadTokens: 114511
+      cacheEligibleInputTokens: 138600
+      priceVersion: litellm-2026-10-31-b264711

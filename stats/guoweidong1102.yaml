@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-21T06:06:48.430Z
+updatedAt: 2026-12-21T06:07:04.286Z
 skills:
   teamai:
     count: 362
@@ -56,11 +56,11 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3300
+  sessions: 3301
   interrupt: 0
   toolReject: 0
   correction: 339
-prompts: 13617
+prompts: 13618
 tokens:
   input: 75730448
   output: 3279007
@@ -483,11 +483,11 @@ daily:
     cacheEligibleInputTokens: 209009
 attended:
   interventions:
-    sessions: 87
+    sessions: 88
     interrupt: 0
     toolReject: 0
     correction: 13
-  prompts: 177
+  prompts: 178
   tokens:
     input: 1117657
     output: 85050

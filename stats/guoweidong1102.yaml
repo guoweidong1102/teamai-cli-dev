@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-21T06:20:19.470Z
+updatedAt: 2026-12-21T06:22:14.079Z
 skills:
   teamai:
     count: 362
@@ -56,15 +56,15 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3306
+  sessions: 3312
   interrupt: 0
   toolReject: 0
   correction: 339
-prompts: 13628
+prompts: 13634
 tokens:
-  input: 75762803
-  output: 3282990
-  cacheRead: 641593889
+  input: 75799523
+  output: 3283098
+  cacheRead: 641647905
   cacheCreation: 0
 daily:
   2026-10-12:
@@ -472,27 +472,27 @@ daily:
     cacheEligibleInputTokens: 3290881
     priceVersion: litellm-2026-10-31-b264711
   2026-12-21:
-    sessionsEnded: 3
-    sessionsSucceeded: 3
-    promptTurns: 10
-    durationMs: 569886
+    sessionsEnded: 8
+    sessionsSucceeded: 8
+    promptTurns: 15
+    durationMs: 584889
     sessionsCorrected: 0
     pricedRequests: 9
     costMicros: 16275
-    cacheReadTokens: 474890
-    cacheEligibleInputTokens: 532403
+    cacheReadTokens: 528906
+    cacheEligibleInputTokens: 623139
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 93
+    sessions: 99
     interrupt: 0
     toolReject: 0
     correction: 13
-  prompts: 188
+  prompts: 194
   tokens:
-    input: 1150012
-    output: 89033
-    cacheRead: 30398881
+    input: 1186732
+    output: 89141
+    cacheRead: 30452897
     cacheCreation: 0
   daily:
     2026-12-05:
@@ -550,15 +550,15 @@ attended:
       cacheEligibleInputTokens: 3290881
       priceVersion: litellm-2026-10-31-b264711
     2026-12-21:
-      sessionsEnded: 3
-      sessionsSucceeded: 3
-      promptTurns: 10
-      durationMs: 569886
+      sessionsEnded: 8
+      sessionsSucceeded: 8
+      promptTurns: 15
+      durationMs: 584889
       sessionsCorrected: 0
       pricedRequests: 9
       costMicros: 16275
-      cacheReadTokens: 474890
-      cacheEligibleInputTokens: 532403
+      cacheReadTokens: 528906
+      cacheEligibleInputTokens: 623139
       priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:

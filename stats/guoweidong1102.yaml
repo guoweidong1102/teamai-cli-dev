@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-25T08:01:10.042Z
+updatedAt: 2026-12-25T08:03:55.132Z
 skills:
   teamai:
     count: 362
@@ -56,15 +56,15 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3605
+  sessions: 3606
   interrupt: 0
   toolReject: 0
   correction: 354
-prompts: 14097
+prompts: 14098
 tokens:
-  input: 79246491
-  output: 3860445
-  cacheRead: 792183227
+  input: 79269602
+  output: 3864818
+  cacheRead: 797744599
   cacheCreation: 0
 daily:
   2026-10-12:
@@ -496,12 +496,12 @@ daily:
     sessionsEnded: 7
     sessionsSucceeded: 6
     promptTurns: 111
-    durationMs: 17660286
+    durationMs: 17815339
     sessionsCorrected: 1
     pricedRequests: 5
     costMicros: 86515
-    cacheReadTokens: 98458487
-    cacheEligibleInputTokens: 100666435
+    cacheReadTokens: 104019859
+    cacheEligibleInputTokens: 106250918
     priceVersion: litellm-2026-10-31-b264711
   2026-12-24:
     sessionsEnded: 4
@@ -526,15 +526,15 @@ daily:
     cacheEligibleInputTokens: 1184034
 attended:
   interventions:
-    sessions: 392
+    sessions: 393
     interrupt: 0
     toolReject: 0
     correction: 28
-  prompts: 657
+  prompts: 658
   tokens:
-    input: 4633700
-    output: 666488
-    cacheRead: 180988219
+    input: 4656811
+    output: 670861
+    cacheRead: 186549591
     cacheCreation: 0
   daily:
     2026-12-05:
@@ -616,12 +616,12 @@ attended:
       sessionsEnded: 7
       sessionsSucceeded: 6
       promptTurns: 111
-      durationMs: 17660286
+      durationMs: 17815339
       sessionsCorrected: 1
       pricedRequests: 5
       costMicros: 86515
-      cacheReadTokens: 98458487
-      cacheEligibleInputTokens: 100666435
+      cacheReadTokens: 104019859
+      cacheEligibleInputTokens: 106250918
       priceVersion: litellm-2026-10-31-b264711
     2026-12-24:
       sessionsEnded: 4

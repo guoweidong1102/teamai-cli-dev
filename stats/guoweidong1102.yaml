@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-25T08:03:55.132Z
+updatedAt: 2026-12-25T08:18:07.099Z
 skills:
   teamai:
     count: 362
@@ -56,15 +56,15 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3606
+  sessions: 3607
   interrupt: 0
   toolReject: 0
   correction: 354
-prompts: 14098
+prompts: 14101
 tokens:
-  input: 79269602
-  output: 3864818
-  cacheRead: 797744599
+  input: 79302584
+  output: 3867245
+  cacheRead: 800809115
   cacheCreation: 0
 daily:
   2026-10-12:
@@ -495,13 +495,13 @@ daily:
   2026-12-23:
     sessionsEnded: 7
     sessionsSucceeded: 6
-    promptTurns: 111
-    durationMs: 17815339
+    promptTurns: 113
+    durationMs: 17920468
     sessionsCorrected: 1
     pricedRequests: 5
     costMicros: 86515
-    cacheReadTokens: 104019859
-    cacheEligibleInputTokens: 106250918
+    cacheReadTokens: 107084375
+    cacheEligibleInputTokens: 109348416
     priceVersion: litellm-2026-10-31-b264711
   2026-12-24:
     sessionsEnded: 4
@@ -526,15 +526,15 @@ daily:
     cacheEligibleInputTokens: 1184034
 attended:
   interventions:
-    sessions: 393
+    sessions: 394
     interrupt: 0
     toolReject: 0
     correction: 28
-  prompts: 658
+  prompts: 661
   tokens:
-    input: 4656811
-    output: 670861
-    cacheRead: 186549591
+    input: 4689793
+    output: 673288
+    cacheRead: 189614107
     cacheCreation: 0
   daily:
     2026-12-05:
@@ -615,13 +615,13 @@ attended:
     2026-12-23:
       sessionsEnded: 7
       sessionsSucceeded: 6
-      promptTurns: 111
-      durationMs: 17815339
+      promptTurns: 113
+      durationMs: 17920468
       sessionsCorrected: 1
       pricedRequests: 5
       costMicros: 86515
-      cacheReadTokens: 104019859
-      cacheEligibleInputTokens: 106250918
+      cacheReadTokens: 107084375
+      cacheEligibleInputTokens: 109348416
       priceVersion: litellm-2026-10-31-b264711
     2026-12-24:
       sessionsEnded: 4
@@ -647,8 +647,8 @@ attended:
 outcomes:
   attended:
     none:
-      sessions: 400
+      sessions: 402
       tokens:
-        input: 2728663
-        output: 443488
+        input: 2804985
+        output: 455636
       interventions: 21

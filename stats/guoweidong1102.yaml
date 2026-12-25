@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-24T20:39:51.999Z
+updatedAt: 2026-12-25T00:01:10.825Z
 skills:
   teamai:
     count: 362
@@ -56,11 +56,11 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3541
+  sessions: 3548
   interrupt: 0
   toolReject: 0
   correction: 353
-prompts: 13991
+prompts: 13998
 tokens:
   input: 78370653
   output: 3758398
@@ -516,11 +516,11 @@ daily:
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 328
+    sessions: 335
     interrupt: 0
     toolReject: 0
     correction: 27
-  prompts: 551
+  prompts: 558
   tokens:
     input: 3757862
     output: 564441
@@ -627,8 +627,8 @@ attended:
 outcomes:
   attended:
     none:
-      sessions: 298
+      sessions: 338
       tokens:
-        input: 2185019
-        output: 284310
+        input: 2456841
+        output: 363899
       interventions: 21

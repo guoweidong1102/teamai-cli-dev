@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-26T03:00:23.710Z
+updatedAt: 2026-12-26T03:09:24.933Z
 skills:
   teamai:
     count: 362
@@ -62,9 +62,9 @@ interventions:
   correction: 361
 prompts: 14235
 tokens:
-  input: 80233717
-  output: 4066501
-  cacheRead: 884525469
+  input: 80303754
+  output: 4076429
+  cacheRead: 885616477
   cacheCreation: 0
 daily:
   2026-10-12:
@@ -524,6 +524,16 @@ daily:
     costMicros: 0
     cacheReadTokens: 80931006
     cacheEligibleInputTokens: 81855882
+  2026-12-26:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 93372
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 1091008
+    cacheEligibleInputTokens: 1161045
 attended:
   interventions:
     sessions: 450
@@ -532,9 +542,9 @@ attended:
     correction: 35
   prompts: 795
   tokens:
-    input: 5620926
-    output: 872544
-    cacheRead: 273330461
+    input: 5690963
+    output: 882472
+    cacheRead: 274421469
     cacheCreation: 0
   daily:
     2026-12-05:
@@ -644,6 +654,16 @@ attended:
       costMicros: 0
       cacheReadTokens: 80931006
       cacheEligibleInputTokens: 81855882
+    2026-12-26:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 93372
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 1091008
+      cacheEligibleInputTokens: 1161045
 outcomes:
   attended:
     none:

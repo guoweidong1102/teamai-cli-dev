@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-26T03:58:11.171Z
+updatedAt: 2026-12-26T04:03:56.082Z
 skills:
   teamai:
     count: 362
@@ -56,15 +56,15 @@ skills:
     count: 11
     lastUsed: 2026-11-03T03:00:44.830Z
 interventions:
-  sessions: 3681
+  sessions: 3683
   interrupt: 0
   toolReject: 0
   correction: 362
-prompts: 14272
+prompts: 14276
 tokens:
-  input: 80885543
-  output: 4198239
-  cacheRead: 923686225
+  input: 80903413
+  output: 4203804
+  cacheRead: 927641694
   cacheCreation: 0
 daily:
   2026-10-12:
@@ -495,8 +495,8 @@ daily:
   2026-12-23:
     sessionsEnded: 7
     sessionsSucceeded: 6
-    promptTurns: 175
-    durationMs: 43951994
+    promptTurns: 177
+    durationMs: 44297846
     sessionsCorrected: 2
     pricedRequests: 5
     costMicros: 86515
@@ -507,12 +507,12 @@ daily:
     sessionsEnded: 4
     sessionsSucceeded: 4
     promptTurns: 24
-    durationMs: 4956204
+    durationMs: 5229984
     sessionsCorrected: 0
     pricedRequests: 78
     costMicros: 2029010
-    cacheReadTokens: 39101092
-    cacheEligibleInputTokens: 39796849
+    cacheReadTokens: 43056561
+    cacheEligibleInputTokens: 43770188
     priceVersion: litellm-2026-10-31-b264711
   2026-12-25:
     sessionsEnded: 4
@@ -536,15 +536,15 @@ daily:
     cacheEligibleInputTokens: 1672988
 attended:
   interventions:
-    sessions: 468
+    sessions: 470
     interrupt: 0
     toolReject: 0
     correction: 36
-  prompts: 832
+  prompts: 836
   tokens:
-    input: 6272752
-    output: 1004282
-    cacheRead: 312491217
+    input: 6290622
+    output: 1009847
+    cacheRead: 316446686
     cacheCreation: 0
   daily:
     2026-12-05:
@@ -625,8 +625,8 @@ attended:
     2026-12-23:
       sessionsEnded: 7
       sessionsSucceeded: 6
-      promptTurns: 175
-      durationMs: 43951994
+      promptTurns: 177
+      durationMs: 44297846
       sessionsCorrected: 2
       pricedRequests: 5
       costMicros: 86515
@@ -637,12 +637,12 @@ attended:
       sessionsEnded: 4
       sessionsSucceeded: 4
       promptTurns: 24
-      durationMs: 4956204
+      durationMs: 5229984
       sessionsCorrected: 0
       pricedRequests: 78
       costMicros: 2029010
-      cacheReadTokens: 39101092
-      cacheEligibleInputTokens: 39796849
+      cacheReadTokens: 43056561
+      cacheEligibleInputTokens: 43770188
       priceVersion: litellm-2026-10-31-b264711
     2026-12-25:
       sessionsEnded: 4

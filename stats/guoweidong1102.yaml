@@ -1,5 +1,5 @@
 username: guoweidong1102
-updatedAt: 2026-12-30T07:37:25.739Z
+updatedAt: 2026-12-30T07:39:05.371Z
 skills:
   teamai:
     count: 362
@@ -568,7 +568,7 @@ daily:
     sessionsEnded: 16
     sessionsSucceeded: 14
     promptTurns: 38
-    durationMs: 4471776
+    durationMs: 4575516
     sessionsCorrected: 2
     pricedRequests: 0
     costMicros: 0
@@ -738,7 +738,7 @@ attended:
       sessionsEnded: 16
       sessionsSucceeded: 14
       promptTurns: 38
-      durationMs: 4471776
+      durationMs: 4575516
       sessionsCorrected: 2
       pricedRequests: 0
       costMicros: 0
